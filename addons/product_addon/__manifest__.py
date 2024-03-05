@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 {
     'name': 'Next Basket Product Extension',
     'version': '16.0.1',
